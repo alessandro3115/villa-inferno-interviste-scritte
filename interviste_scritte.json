@@ -178,5 +178,59 @@
     "anno_album": 2026,
     "link": "https://radiofreccia.rtl.it/notizie/interviste/gli-zen-circus-a-radiofreccia-raccontano-il-disertore-e-il-ritorno-nei-club/",
     "type": "interview"
+  },
+  "sentireascoltare_2009": {
+    "titolo": "Andate tutti affanculo",
+    "testata": "Sentireascoltare",
+    "anno": 2009,
+    "album": "Andate tutti affanculo",
+    "anno_album": 2009,
+    "link": "https://www.sentireascoltare.com/articoli/zen-circus-intervista-2009/",
+    "type": "interview"
+  },
+  "campaniarock_2010": {
+    "titolo": "Le interviste/3: Zen Circus",
+    "testata": "Campania Rock",
+    "anno": 2010,
+    "album": "Andate tutti affanculo",
+    "anno_album": 2009,
+    "link": "https://campaniarock.wordpress.com/2010/03/03/le-interviste3-zen-circus/",
+    "type": "interview"
+  },
+  "out_2011": {
+    "titolo": "Intervista a Karim (The Zen Circus)",
+    "testata": "Out",
+    "anno": 2011,
+    "album": "Nati per subire",
+    "anno_album": 2011,
+    "link": "https://blogdiout.wordpress.com/2011/09/20/intervista-a-karim-dei-the-zen-circus/",
+    "type": "interview"
+  },
+  "spaziorock_2012": {
+    "titolo": "Intervista – The Zen Circus (Andrea Appino)",
+    "testata": "SpazioRock",
+    "anno": 2012,
+    "album": "Nati per subire",
+    "anno_album": 2011,
+    "link": "https://www.spaziorock.it/the-zen-circus-andrea-appino-2012-01-24-082038/",
+    "type": "interview"
+  },
+  "lastampa_2012": {
+    "titolo": "Zen Circus: “Non chiamateci indie”",
+    "testata": "La Stampa",
+    "anno": 2012,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.lastampa.it/torino/2012/12/13/news/zen-circus-non-chiamateci-indie-1.36351805/amp/",
+    "type": "interview"
+  },
+  "distopic_2016": {
+    "titolo": "ZEN CIRCUS «Il pop non è una categoria negativa, è una cosa orrenda se suona tarocco»",
+    "testata": "Distopic",
+    "anno": 2016,
+    "album": "La terza guerra mondiale",
+    "anno_album": 2016,
+    "link": "https://www.distopic.it/zen-circus-intervista2016/",
+    "type": "interview"
   }
 }
