@@ -412,5 +412,32 @@
     "anno_album": 2025,
     "link": "https://www.mescalina.it/musica/interviste/06/10/2025/Intervista-con-the-zen-circus",
     "type": "interview"
+  },
+  "beautifulfreaks_2008": {
+    "titolo": "Zen Circus – Intervista (Beautiful Freaks n. 30)",
+    "testata": "Beautiful Freaks",
+    "anno": 2008,
+    "album": "Villa Inferno",
+    "anno_album": 2008,
+    "link": "https://www.beautifulfreaks.org/online/wp-content/uploads/2009/06/bf_30.pdf#page=7",
+    "type": "interview"
+  },
+  "tgcom24_2011": {
+    "titolo": "L'eterno viaggio degli Zen Circus",
+    "testata": "TGcom24",
+    "anno": 2011,
+    "album": "Nati per subire",
+    "anno_album": 2011,
+    "link": "https://www.tgcom24.mediaset.it/spettacolo/articoli/504592/l-eterno-viaggio-degli-zen-circus.shtml",
+    "type": "interview"
+  },
+  "mescalina_feltrinelli_2014": {
+    "titolo": "The Zen Circus – Presentazione di Canzoni contro la natura e domande del pubblico",
+    "testata": "Mescalina",
+    "anno": 2014,
+    "album": "Canzoni contro la natura",
+    "anno_album": 2014,
+    "link": "https://www.mescalina.it/musica/live/24/01/2014/the-zen-circus",
+    "type": "interview"
   }
 }
