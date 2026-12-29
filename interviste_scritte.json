@@ -304,5 +304,41 @@
     "anno_album": 2025,
     "link": "https://www.rollingstone.it/musica/interviste-musica/gli-zen-circus-vogliono-venderti-il-male/1005524/",
     "type": "interview"
+  },
+  "mescalina_2016": {
+    "titolo": "The Zen Circus – Dove scappare se scoppia la terza guerra mondiale?",
+    "testata": "Mescalina",
+    "anno": 2016,
+    "album": "La terza guerra mondiale",
+    "anno_album": 2016,
+    "link": "https://www.mescalina.it/musica/interviste/28/09/2016/the-zen-circus",
+    "type": "interview"
+  },
+  "repubblica_2019": {
+    "titolo": "Zen Circus: “Outsider noi? All'Ariston sarà come una festa tra amici”",
+    "testata": "la Repubblica",
+    "anno": 2019,
+    "album": "Vivi si muore 1999-2019",
+    "anno_album": 2019,
+    "link": "https://www.repubblica.it/spettacoli/2019/01/09/news/zen_circus_outsider_noi_all_ariston_sara_come_una_festa_tra_amici_-300981801/amp/",
+    "type": "interview"
+  },
+  "rollingstone_2019": {
+    "titolo": "Sanremo, Carolina Crescentini intervista gli Zen Circus",
+    "testata": "Rolling Stone Italia",
+    "anno": 2019,
+    "album": "Vivi si muore 1999-2019",
+    "anno_album": 2019,
+    "link": "https://www.rollingstone.it/musica/interviste-musica/sanremo-carolina-crescentini-intervista-gli-zen-circus/444801/",
+    "type": "interview"
+  },
+  "traks_2019_pem": {
+    "titolo": "Zen Circus @ Pem! Parole e Musica in Monferrato: intervista e report",
+    "testata": "TRAKS",
+    "anno": 2019,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.musictraks.com/zen-circus-intervista-e-report/",
+    "type": "interview"
   }
 }
