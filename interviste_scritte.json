@@ -160,5 +160,14 @@
     "anno_album": null,
     "link": "https://cbcomunica.it/portfolio/574/",
     "type": "interview"
+  },
+  "gvnews_2026_disertore": {
+    "titolo": "The Zen Circus - Amore Night Club: intervista a Ufo",
+    "testata": "GV News",
+    "anno": 2026,
+    "album": "Il disertore",
+    "anno_album": 2026,
+    "link": "https://www.gvnews.it/the-zen-circus-amore-night-club-il-disertore/",
+    "type": "interview"
   }
 }
