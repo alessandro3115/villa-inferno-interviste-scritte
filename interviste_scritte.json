@@ -232,5 +232,77 @@
     "anno_album": 2016,
     "link": "https://www.distopic.it/zen-circus-intervista2016/",
     "type": "interview"
+  },
+  "xl_2014": {
+    "titolo": "Zen Circus, musica contro il sistema",
+    "testata": "XL – la Repubblica",
+    "anno": 2014,
+    "album": "Canzoni contro la natura",
+    "anno_album": 2014,
+    "link": "https://xl.repubblica.it/articoli/zen-circus-musica-contro-il-sistema/8445/",
+    "type": "interview"
+  },
+  "tomtomrock_2016": {
+    "titolo": "Intervista: Zen Circus – Una vita in musica, la musica come vita",
+    "testata": "TomTomRock",
+    "anno": 2016,
+    "album": "La terza guerra mondiale",
+    "anno_album": 2016,
+    "link": "https://www.tomtomrock.it/interview/zen-circus-una-vita-in-musica-la-musica-come-vita/",
+    "type": "interview"
+  },
+  "offtopic_2018": {
+    "titolo": "Non siamo mai stati di moda e questa forse è stata la nostra fortuna – Intervista a Ufo (The Zen Circus)",
+    "testata": "Off Topic Magazine",
+    "anno": 2018,
+    "album": "Il fuoco in una stanza",
+    "anno_album": 2018,
+    "link": "https://offtopicmagazine.net/2018/08/28/intervista-ufo-the-zen-circus/",
+    "type": "interview"
+  },
+  "sorrisi_2019": {
+    "titolo": "Sanremo 2019, intervista agli Zen Circus: «Festeggiamo 20 anni di carriera»",
+    "testata": "TV Sorrisi e Canzoni",
+    "anno": 2019,
+    "album": "Vivi si muore 1999-2019",
+    "anno_album": 2019,
+    "link": "https://www.sorrisi.com/musica/sanremo/sanremo-2019-intervista-agli-zen-circus-festeggiamo-20-anni-di-carriera/",
+    "type": "interview"
+  },
+  "musicadalpalco_2021": {
+    "titolo": "THE ZEN CIRCUS: Crediamo nella liturgia live come momento fondante del rock (Intervista)",
+    "testata": "Musica dal Palco",
+    "anno": 2021,
+    "album": "L’ultima casa accogliente",
+    "anno_album": 2020,
+    "link": "https://www.musicadalpalco.com/2021/07/02/the-zen-circus-lultima-casa-accogliente-tour-intervista/",
+    "type": "interview"
+  },
+  "sentireascoltare_2022": {
+    "titolo": "Non fare le cose sempre uguali: intervista a Ufo degli Zen Circus",
+    "testata": "Sentireascoltare",
+    "anno": 2022,
+    "album": "Cari fottutissimi amici",
+    "anno_album": 2022,
+    "link": "https://www.sentireascoltare.com/articoli/intervista-ufo-zen-circus-2022/",
+    "type": "interview"
+  },
+  "billboard_2022": {
+    "titolo": "Zen Circus: «”Cari fottutissimi amici” la discografia è in crisi, noi no». L’intervista",
+    "testata": "Billboard Italia",
+    "anno": 2022,
+    "album": "Cari fottutissimi amici",
+    "anno_album": 2022,
+    "link": "https://billboard.it/interviste/zen-circus-cari-fottutissimi-amici-album-intervista/2022/06/0191260/",
+    "type": "interview"
+  },
+  "rollingstone_2025": {
+    "titolo": "Gli Zen Circus vogliono venderti il male",
+    "testata": "Rolling Stone Italia",
+    "anno": 2025,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://www.rollingstone.it/musica/interviste-musica/gli-zen-circus-vogliono-venderti-il-male/1005524/",
+    "type": "interview"
   }
 }
