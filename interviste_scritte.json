@@ -466,5 +466,14 @@
     "anno_album": 2020,
     "link": "https://www.corriereromagna.it/archivio/the-zen-circus-sul-palco-del-verucchio-music-festival-JWCR252847",
     "type": "interview"
+  },
+  "distorsioni_2012": {
+    "titolo": "Una conversazione amorale con gli Zen Circus",
+    "testata": "Distorsioni",
+    "anno": 2012,
+    "album": "Nati per subire",
+    "anno_album": 2011,
+    "link": "https://www.distorsioni.net/canali/interviste/una-conversazione-amorale-con-gli-zen-circus",
+    "type": "interview"
   }
 }
