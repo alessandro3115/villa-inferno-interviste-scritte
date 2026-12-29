@@ -439,5 +439,32 @@
     "anno_album": 2014,
     "link": "https://www.mescalina.it/musica/live/24/01/2014/the-zen-circus",
     "type": "interview"
+  },
+  "tgcom24_2019": {
+    "titolo": "Zen Circus, dai centri sociali a Sanremo: \"Ma non cambieremo la nostra natura\"",
+    "testata": "TGcom24",
+    "anno": 2019,
+    "album": "Vivi si muore 1999-2019",
+    "anno_album": 2019,
+    "link": "https://www.tgcom24.mediaset.it/spettacolo/zen-circus-dai-centri-sociali-a-sanremo-ma-non-cambieremo-la-nostra-natura-_3186954-201902a.shtml",
+    "type": "interview"
+  },
+  "giornaledellospettacolo_2019": {
+    "titolo": "Gli Zen Circus: «Pisa contro chi si sdraia sulle panchine ci ha fatto schifo»",
+    "testata": "Giornale dello Spettacolo",
+    "anno": 2019,
+    "album": "Vivi si muore 1999-2019",
+    "anno_album": 2019,
+    "link": "https://giornaledellospettacolo.globalist.it/musica/2019/03/14/gli-zen-circus-pisa-contro-chi-si-sdraia-sulle-panchine-ci-ha-fatto-schifo/amp/",
+    "type": "interview"
+  },
+  "corriereromagna_2021": {
+    "titolo": "The Zen Circus sul palco del \"Verucchio music festival\"",
+    "testata": "Corriere Romagna",
+    "anno": 2021,
+    "album": "L’ultima casa accogliente",
+    "anno_album": 2020,
+    "link": "https://www.corriereromagna.it/archivio/the-zen-circus-sul-palco-del-verucchio-music-festival-JWCR252847",
+    "type": "interview"
   }
 }
