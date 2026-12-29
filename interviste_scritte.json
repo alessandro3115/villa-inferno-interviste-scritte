@@ -169,5 +169,14 @@
     "anno_album": 2026,
     "link": "https://www.gvnews.it/the-zen-circus-amore-night-club-il-disertore/",
     "type": "interview"
+  },
+  "radiofreccia_2026_disertore": {
+    "titolo": "Gli Zen Circus a Radiofreccia raccontano \"Il Disertore\" e il ritorno nei club",
+    "testata": "Radiofreccia",
+    "anno": 2026,
+    "album": "Il disertore",
+    "anno_album": 2026,
+    "link": "https://radiofreccia.rtl.it/notizie/interviste/gli-zen-circus-a-radiofreccia-raccontano-il-disertore-e-il-ritorno-nei-club/",
+    "type": "interview"
   }
 }
