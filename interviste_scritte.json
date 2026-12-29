@@ -367,5 +367,50 @@
     "anno_album": 2025,
     "link": "https://www.intoscana.it/it/zen-circus-il-male-concerto-firenze-intervista/",
     "type": "interview"
+  },
+  "mescalina_2004": {
+    "titolo": "The Zen Circus – Intervista di Christian Verzeletti",
+    "testata": "Mescalina",
+    "anno": 2004,
+    "album": "Doctor Seduction",
+    "anno_album": 2004,
+    "link": "https://www.mescalina.it/musica/interviste/13/04/2004/the-zen-circus",
+    "type": "interview"
+  },
+  "giardinodeileoni_2009_1": {
+    "titolo": "Gimme some truth! Intervista agli Zen Circus (Prima parte)",
+    "testata": "Il giardino dei leoni / Gibson",
+    "anno": 2009,
+    "album": "Andate tutti affanculo",
+    "anno_album": 2009,
+    "link": "https://giardinodeileoni.blogspot.com/2009/09/gimme-some-truth-intervista-agli-zen.html",
+    "type": "interview"
+  },
+  "giardinodeileoni_2009_2": {
+    "titolo": "Gimme some truth! Intervista agli Zen Circus (Seconda parte)",
+    "testata": "Il giardino dei leoni / Gibson",
+    "anno": 2009,
+    "album": "Andate tutti affanculo",
+    "anno_album": 2009,
+    "link": "https://giardinodeileoni.blogspot.com/2009/10/gimme-some-truth-intervista-agli-zen.html",
+    "type": "interview"
+  },
+  "mescalina_2018": {
+    "titolo": "Un fuoco inesauribile da oltre vent’anni",
+    "testata": "Mescalina",
+    "anno": 2018,
+    "album": "Il fuoco in una stanza",
+    "anno_album": 2018,
+    "link": "https://www.mescalina.it/musica/interviste/04/05/2018/the-zen-circus",
+    "type": "interview"
+  },
+  "mescalina_2025": {
+    "titolo": "Il Male, dentro e fuori di noi",
+    "testata": "Mescalina",
+    "anno": 2025,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://www.mescalina.it/musica/interviste/06/10/2025/Intervista-con-the-zen-circus",
+    "type": "interview"
   }
 }
