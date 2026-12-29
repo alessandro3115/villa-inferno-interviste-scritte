@@ -340,5 +340,32 @@
     "anno_album": null,
     "link": "https://www.musictraks.com/zen-circus-intervista-e-report/",
     "type": "interview"
+  },
+  "radioitalia_2019": {
+    "titolo": "The Zen Circus al Festival di Sanremo 2019: “Siamo l’ossessione di Nek”",
+    "testata": "Radio Italia",
+    "anno": 2019,
+    "album": "Vivi si muore 1999-2019",
+    "anno_album": 2019,
+    "link": "https://www.radioitalia.it/news/the_zen_circus_al_festival_di_sanremo_2019_siamo_l_ossessione_di_nek_-469745",
+    "type": "interview"
+  },
+  "vanityfair_2025": {
+    "titolo": "The Zen Circus: «L'indie è morto quando è diventato mainstream»",
+    "testata": "Vanity Fair Italia",
+    "anno": 2025,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://www.vanityfair.it/article/the-zen-circus-il-male-intervista-album-musica-sanremo",
+    "type": "interview"
+  },
+  "intoscana_2025": {
+    "titolo": "Gli Zen Circus suonano per restare umani tra fragilità e redenzione, guardando in faccia “Il Male”",
+    "testata": "Intoscana",
+    "anno": 2025,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://www.intoscana.it/it/zen-circus-il-male-concerto-firenze-intervista/",
+    "type": "interview"
   }
 }
