@@ -664,5 +664,86 @@
     "anno_album": 2020,
     "link": "https://www.tuttorock.com/the-zen-circus-intervista-a-karim-qqru/",
     "type": "interview"
+  },
+  "distorsioni_2018": {
+    "titolo": "Gli Zen Circus raccontano Il fuoco in una stanza",
+    "testata": "Distorsioni",
+    "anno": 2018,
+    "album": "Il fuoco in una stanza",
+    "anno_album": 2018,
+    "link": "https://www.distorsioni.net/canali/interviste/%C2%ABosserviamo-impariamo-e-proseguiamo-sulla-nostra-strada%C2%BB",
+    "type": "interview"
+  },
+  "repubblica_ventanni_2019": {
+    "titolo": "Vent’anni di Zen Circus – Dal Macchia Nera a Sanremo",
+    "testata": "la Repubblica",
+    "anno": 2019,
+    "album": "Vivi si muore 1999-2019",
+    "anno_album": 2019,
+    "link": "https://www.repubblica.it/spettacoli/musica/2019/04/13/news/zen_circus-223912745/",
+    "type": "interview"
+  },
+  "repubblica_antibiografia_2019": {
+    "titolo": "Zen Circus e la loro antibiografia – Benedetti gli errori",
+    "testata": "la Repubblica",
+    "anno": 2019,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.repubblica.it/cronaca/2019/09/12/news/zen_circus_e_la_loro_antibiografia_benedetti_gli_errori_-301109902/amp/",
+    "type": "interview"
+  },
+  "unita_ufo_2025": {
+    "titolo": "Il viaggio degli Zen Circus dentro Il Male – Intervista a Ufo",
+    "testata": "l’Unità",
+    "anno": 2025,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://www.unita.it/2025/11/05/zen-circus-ufo-male-musica-italiana-segreto/",
+    "type": "interview"
+  },
+  "ful_2025": {
+    "titolo": "La fragilità è reale – Intervista agli Zen Circus",
+    "testata": "FUL – Firenze Urban Lifestyle",
+    "anno": 2025,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://firenzeurbanlifestyle.com/intervista-zen-circus/",
+    "type": "interview"
+  },
+  "lanazione_firenze_2025": {
+    "titolo": "The Zen Circus, il ritorno – Il male non fa più paura",
+    "testata": "La Nazione",
+    "anno": 2025,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://www.lanazione.it/firenze/cronaca/the-zen-circus-il-ritorno-f4781fcc",
+    "type": "interview"
+  },
+  "lavocedigenova_balena_2026": {
+    "titolo": "Balena Festival – Ufo racconta il ritorno degli Zen Circus a Genova",
+    "testata": "La Voce di Genova",
+    "anno": 2026,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://www.lavocedigenova.it/2026/07/21/amp/argomenti/cultura-4/articolo/gli-zen-circus-tornano-al-balena-festival-siamo-gli-scappati-di-casa-a-cui-la-gente-da-retta.html",
+    "type": "interview"
+  },
+  "lanazione_liberitutti_2026": {
+    "titolo": "The Zen Circus al Liberi Tutti Festival – Intervista a Ufo",
+    "testata": "La Nazione",
+    "anno": 2026,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://www.lanazione.it/firenze/cronaca/the-zen-circus-al-liberi-ef8b54e6",
+    "type": "interview"
+  },
+  "nuovasardegna_sarock_2026": {
+    "titolo": "Sa*Rock Festival – Karim Qqru racconta il tour degli Zen Circus",
+    "testata": "La Nuova Sardegna",
+    "anno": 2026,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://www.lanuovasardegna.it/tempo-libero/2026/07/05/news/the-zen-circus-sanremo-non-ci-ha-cambiati-l-anima-non-conta-e-catene-scrivendole-abbia-subito-avvertito-il-brividino-1.100891288",
+    "type": "interview"
   }
 }
