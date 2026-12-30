@@ -610,5 +610,59 @@
     "anno_album": 2025,
     "link": "https://www.ilrestodelcarlino.it/bologna/cronaca/zen-circus-il-male-cammina-0446af1d",
     "type": "interview"
+  },
+  "il_piccolo_elisa_russo_2009": {
+    "titolo": "Zen Circus e Lombroso – Appino racconta il passaggio all’italiano",
+    "testata": "Il Piccolo – Elisa Russo",
+    "anno": 2009,
+    "album": "Andate tutti affanculo",
+    "anno_album": 2009,
+    "link": "https://elisarusso.wordpress.com/2009/03/29/zen-circus-e-lombroso-2/",
+    "type": "interview"
+  },
+  "sonofmarketing_2011": {
+    "titolo": "Zen Circus – Una breve chiacchierata con Karim Qqru",
+    "testata": "SonOfMarketing / Paperblog",
+    "anno": 2011,
+    "album": "Nati per subire",
+    "anno_album": 2011,
+    "link": "https://it.paperblog.com/interviste-zen-circus-una-breve-chiacchierata-con-karim-qqru-655176/",
+    "type": "interview"
+  },
+  "cambia_parte_segue_2017": {
+    "titolo": "Within The Sound Of Pisa – Intervista con gli Zen Circus ad Alessandria",
+    "testata": "Cambia Parte Segue",
+    "anno": 2017,
+    "album": "La terza guerra mondiale",
+    "anno_album": 2016,
+    "link": "https://flytheboss.wordpress.com/2017/03/08/within-the-sound-of-pisa-intervista-con-gli-zen-circus/",
+    "type": "interview"
+  },
+  "nonsensemag_2017": {
+    "titolo": "The Zen Circus – Tra guerre vere e psicologiche ci raccontano la realtà",
+    "testata": "Nonsense Magazine",
+    "anno": 2017,
+    "album": "La terza guerra mondiale",
+    "anno_album": 2016,
+    "link": "https://www.nonsensemag.it/no-interview-the-zen-circus-guerre-vere-psicologiche-ci-raccontano-la-realta/",
+    "type": "interview"
+  },
+  "tuttorock_ufo_2018": {
+    "titolo": "The Zen Circus – Intervista a Ufo sul nuovo disco “Il fuoco in una stanza”",
+    "testata": "TuttoRock Magazine",
+    "anno": 2018,
+    "album": "Il fuoco in una stanza",
+    "anno_album": 2018,
+    "link": "https://www.tuttorock.com/the-zen-circus-intervista-a-ufo-sul-nuovo-disco-il-fuoco-in-una-stanza/",
+    "type": "interview"
+  },
+  "tuttorock_karim_2020": {
+    "titolo": "The Zen Circus – Intervista a Karim Qqru su “L’ultima casa accogliente”",
+    "testata": "TuttoRock Magazine",
+    "anno": 2020,
+    "album": "L’ultima casa accogliente",
+    "anno_album": 2020,
+    "link": "https://www.tuttorock.com/the-zen-circus-intervista-a-karim-qqru/",
+    "type": "interview"
   }
 }
