@@ -745,5 +745,14 @@
     "anno_album": 2025,
     "link": "https://www.lanuovasardegna.it/tempo-libero/2026/07/05/news/the-zen-circus-sanremo-non-ci-ha-cambiati-l-anima-non-conta-e-catene-scrivendole-abbia-subito-avvertito-il-brividino-1.100891288",
     "type": "interview"
+  },
+  "lindiependente_ufo_2018": {
+    "titolo": "The Zen Circus – Il live report e l’intervista a Ufo",
+    "testata": "L’Indiependente",
+    "anno": 2018,
+    "album": "Il fuoco in una stanza",
+    "anno_album": 2018,
+    "link": "https://www.lindiependente.it/the-zen-circus-il-live-report-e-lintervista/",
+    "type": "interview"
   }
 }
