@@ -493,5 +493,122 @@
     "anno_album": 2014,
     "link": "https://edicola.zai.net/emagazine/downloadIssuePdf/313/Zai.net%20Lab%20-%20marzo%202014.pdf#page=26",
     "type": "interview"
+  },
+  "newsic_2005": {
+    "titolo": "Vita e opinioni degli Zen Circus – Intervista ad Appino",
+    "testata": "Newsic",
+    "anno": 2005,
+    "album": "Vita e opinioni di Nello Scarpellini, gentiluomo",
+    "anno_album": 2005,
+    "link": "https://archivio.newsic.it/artisti/body_artisti.php%3Fid%3D314.html",
+    "type": "interview"
+  },
+  "lanazione_2014": {
+    "titolo": "Appino, dal premio Tenco da solista all’album con gli Zen Circus",
+    "testata": "La Nazione",
+    "anno": 2014,
+    "album": "Canzoni contro la natura",
+    "anno_album": 2014,
+    "link": "https://www.lanazione.it/pisa/cronaca/2014/01/29/1017339-appino_premio_tenco_solista_album_circus_faccio_musica_piace_diverto.shtml",
+    "type": "interview"
+  },
+  "ukizero_2016": {
+    "titolo": "Zen Circus – Intervista a Karim Qqru sulla Terza guerra mondiale",
+    "testata": "UkiZero",
+    "anno": 2016,
+    "album": "La terza guerra mondiale",
+    "anno_album": 2016,
+    "link": "https://www.ukizero.com/zen-circus-intervista-esclusiva-sulla-terza-guerra-mondiale/",
+    "type": "interview"
+  },
+  "xl_repubblica_2016": {
+    "titolo": "“La terza guerra mondiale” arriva con gli Zen Circus",
+    "testata": "XL – la Repubblica",
+    "anno": 2016,
+    "album": "La terza guerra mondiale",
+    "anno_album": 2016,
+    "link": "https://xl.repubblica.it/articoli/la-terza-guerra-mondiale-arriva-con-gli-zen-circus/48085/",
+    "type": "interview"
+  },
+  "piuomenopop_2017": {
+    "titolo": "La terza guerra sociale – Intervista a Ufo",
+    "testata": "Più o Meno POP",
+    "anno": 2017,
+    "album": "La terza guerra mondiale",
+    "anno_album": 2016,
+    "link": "https://www.piuomenopop.it/index.php/2017/01/10/intervista-zen-circus/",
+    "type": "interview"
+  },
+  "trailcuorelamente_2017": {
+    "titolo": "Intervista ai The Zen Circus – Risponde Ufo",
+    "testata": "Tra il cuore e la mente",
+    "anno": 2017,
+    "album": "La terza guerra mondiale",
+    "anno_album": 2016,
+    "link": "https://trailcuorelamente.altervista.org/intervista-ai-the-zen-circus/",
+    "type": "interview"
+  },
+  "panorama_2018": {
+    "titolo": "“Il fuoco in una stanza”, il nuovo viaggio in camper degli Zen Circus",
+    "testata": "Panorama",
+    "anno": 2018,
+    "album": "Il fuoco in una stanza",
+    "anno_album": 2018,
+    "link": "https://www.panorama.it/tempo-libero/musica/zen-circus-il-fuoco-in-una-stanza-intervista-tour-date",
+    "type": "interview"
+  },
+  "billboard_2020": {
+    "titolo": "Zen Circus, esce “L’ultima casa accogliente” – Intervista ad Appino",
+    "testata": "Billboard Italia",
+    "anno": 2020,
+    "album": "L’ultima casa accogliente",
+    "anno_album": 2020,
+    "link": "https://billboard.it/interviste/zen-circus-lultima-casa-accogliente-intervista-appino/2020/11/1246087/",
+    "type": "interview"
+  },
+  "xl_repubblica_2020": {
+    "titolo": "“L’ultima casa accogliente” degli Zen Circus – Intervista a Karim Qqru",
+    "testata": "XL – la Repubblica",
+    "anno": 2020,
+    "album": "L’ultima casa accogliente",
+    "anno_album": 2020,
+    "link": "https://xl.repubblica.it/articoli/lultima-casa-accogliente-degli-zen-circus/98675/",
+    "type": "interview"
+  },
+  "losthighways_2021": {
+    "titolo": "Attaccati al cordone ombelicale – Intervista ad Appino",
+    "testata": "Lost Highways",
+    "anno": 2021,
+    "album": "L’ultima casa accogliente",
+    "anno_album": 2020,
+    "link": "https://www.losthighways.it/2021/01/04/attaccati-al-cordone-ombelicale-intervista-ad-appino-zen-circus/",
+    "type": "interview"
+  },
+  "rockol_2022": {
+    "titolo": "Gli Zen Circus se ne fregano dei feat studiati a tavolino",
+    "testata": "Rockol",
+    "anno": 2022,
+    "album": "Cari fottutissimi amici",
+    "anno_album": 2022,
+    "link": "https://www.rockol.it/news-730493/zen-circus-intervista-un-disco-con-luca-carboni-motta-e-brunori",
+    "type": "interview"
+  },
+  "revenews_2025": {
+    "titolo": "Zen Circus, Il Male – Intervista",
+    "testata": "Revenews",
+    "anno": 2025,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://www.revenews.it/interviste/2025/09/27/zen-circus-il-male-intervista/amp/",
+    "type": "interview"
+  },
+  "restodelcarlino_2025": {
+    "titolo": "Zen Circus – Il Male cammina tra noi",
+    "testata": "Il Resto del Carlino",
+    "anno": 2025,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://www.ilrestodelcarlino.it/bologna/cronaca/zen-circus-il-male-cammina-0446af1d",
+    "type": "interview"
   }
 }
