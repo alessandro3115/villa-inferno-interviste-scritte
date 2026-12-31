@@ -790,5 +790,104 @@
     "anno_album": null,
     "link": "https://www.lastampa.it/spettacoli/2019/09/10/news/gli-zen-circus-nella-nostra-anti-biografia-il-vaffa-diventa-un-lieto-fine-1.37434412/amp/",
     "type": "interview"
+  },
+  "tuttorock_libro_2019": {
+    "titolo": "The Zen Circus – Intervista sul loro primo libro “Andate tutti affanculo”",
+    "testata": "TuttoRock",
+    "anno": 2019,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.tuttorock.com/the-zen-circus-intervista-sul-loro-primo-libro-andate-tutti-affanculo/",
+    "type": "interview"
+  },
+  "rockol_2020": {
+    "titolo": "Gli Zen Circus sono i nostri Pogues. L’intervista",
+    "testata": "Rockol",
+    "anno": 2020,
+    "album": "L’ultima casa accogliente",
+    "anno_album": 2020,
+    "link": "https://www.rockol.it/news-718040/zen-circus-intervista-sul-nuovo-album-l-ultima-casa-accogliente",
+    "type": "interview"
+  },
+  "intoscana_2020": {
+    "titolo": "La musica reagisce al Covid – Ufo racconta L’ultima casa accogliente",
+    "testata": "intoscana",
+    "anno": 2020,
+    "album": "L’ultima casa accogliente",
+    "anno_album": 2020,
+    "link": "https://www.intoscana.it/it/zen-circus-intervista-ufo/",
+    "type": "interview"
+  },
+  "velvetmag_2020": {
+    "titolo": "The Zen Circus – Abbiamo fatto un patto: tutta la verità e nient’altro che la verità",
+    "testata": "VelvetMag",
+    "anno": 2020,
+    "album": "L’ultima casa accogliente",
+    "anno_album": 2020,
+    "link": "https://www.velvetmag.it/2020/12/07/zen-circus-abbiamo-fatto-un-patto-tutta-la-verita-e-nientaltro-che-la-verita-intervista-esclusiva/",
+    "type": "interview"
+  },
+  "vezmagazine_2020": {
+    "titolo": "La ricetta degli Zen Circus tra ispirazione e coincidenza – Intervista a Ufo",
+    "testata": "VEZ Magazine",
+    "anno": 2020,
+    "album": "L’ultima casa accogliente",
+    "anno_album": 2020,
+    "link": "https://vezmagazine.it/incontra/2020/12/zen-circus-intervista-2020/19673/",
+    "type": "interview"
+  },
+  "raropiu_2025": {
+    "titolo": "Tutti i colori del male secondo i The Zen Circus – Intervista ad Appino (estratto PDF)",
+    "testata": "Raropiù",
+    "anno": 2025,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://www.raropiu.com/wp-content/uploads/2025/10/137OTTOBRE2025-dragged-6.pdf",
+    "type": "interview"
+  },
+  "exitwell_2025": {
+    "titolo": "Gli Zen Circus ci cantano Il Male e noi li dobbiamo ringraziare",
+    "testata": "ExitWell",
+    "anno": 2025,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://www.exitwell.com/gli-zen-circus-ci-cantano-il-male-e-noi-li-dobbiamo-ringraziare-intervista/",
+    "type": "interview"
+  },
+  "sconcerto_2025": {
+    "titolo": "Il male è ovunque, ma parlarne ci fa bene – Intervista a Ufo",
+    "testata": "Sconcerto",
+    "anno": 2025,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://sconcerto.it/the-zen-circus/",
+    "type": "interview"
+  },
+  "lerane_2025": {
+    "titolo": "È il dolore che ci cambierà – Appino racconta il tour degli Zen Circus",
+    "testata": "Le Rane",
+    "anno": 2025,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://www.lerane.net/interviste/zen-circus-il-male-tour/",
+    "type": "interview"
+  },
+  "ilgiorno_2025": {
+    "titolo": "Gli Zen Circus, il “Male” e la merce – Intervista ad Andrea Appino",
+    "testata": "Il Giorno",
+    "anno": 2025,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://www.ilgiorno.it/cultura/gli-zen-circus-il-male-001e770b",
+    "type": "interview"
+  },
+  "robinson_2025": {
+    "titolo": "Zen Circus – Il punk rock contro il Male",
+    "testata": "Robinson – la Repubblica",
+    "anno": 2025,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://www.repubblica.it/robinson/2025/12/29/news/zen_circus_il_punk_rock_contro_il_male-425066621/amp/",
+    "type": "interview"
   }
 }
