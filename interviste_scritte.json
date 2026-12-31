@@ -1033,5 +1033,41 @@
     "anno_album": 2025,
     "link": "https://www.unionesarda.it/spettacoli/karim-qqru-lisola-nel-cuore-mia-nonna-mi-ha-insegnato-il-sardo-prima-dellitaliano-ixz0mr2a",
     "type": "interview"
+  },
+  "off_topic_alcatraz_2016": {
+    "titolo": "Gli Zen Circus all’Alcatraz – La terza guerra mondiale e le origini del nome",
+    "testata": "Off Topic Magazine",
+    "anno": 2016,
+    "album": "La terza guerra mondiale",
+    "anno_album": 2016,
+    "link": "https://offtopicmagazine.net/2016/12/22/zen-circus-intervista-dicembre-2016/",
+    "type": "interview"
+  },
+  "huffpost_romanzo_2019": {
+    "titolo": "Andrea Appino racconta come è nato il romanzo Andate tutti affanculo",
+    "testata": "HuffPost Italia",
+    "anno": 2019,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.huffingtonpost.it/cultura/2019/09/12/news/andrea_appino_ad_huffpost_i_disadattati_mi_hanno_salvato_dal_bullismo_-5398814/",
+    "type": "interview"
+  },
+  "unione_sarda_karim_2020": {
+    "titolo": "Karim Qqru racconta la lavorazione di L’ultima casa accogliente durante il lockdown",
+    "testata": "L’Unione Sarda (Fondazione Sardinia)",
+    "anno": 2020,
+    "album": "L’ultima casa accogliente",
+    "anno_album": 2020,
+    "link": "https://www.fondazionesardinia.eu/la-sardegna-mi-ha-curato-intervista-a-gianpaolo-cuccuru-qqru/",
+    "type": "interview"
+  },
+  "open_il_male_2025": {
+    "titolo": "Appino, Ufo e Karim raccontano Il Male – Estratto dell’intervista",
+    "testata": "Open",
+    "anno": 2025,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://www.open.online/2025/10/12/zen-circus-nuovo-album-intervista-video/",
+    "type": "interview"
   }
 }
