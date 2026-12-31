@@ -763,5 +763,32 @@
     "anno_album": 2009,
     "link": "https://altritaliani.net/article-zen-circus-un-qualunquismo-per/",
     "type": "interview"
+  },
+  "snapitaly_2018": {
+    "titolo": "The Zen Circus, l’intervista con… il fuoco in una stanza",
+    "testata": "Snap Italy",
+    "anno": 2018,
+    "album": "Il fuoco in una stanza",
+    "anno_album": 2018,
+    "link": "https://www.snapitaly.it/the-zen-circus/",
+    "type": "interview"
+  },
+  "socialup_2018": {
+    "titolo": "Intervista The Zen Circus: tra Catene e Panico viviamo Il fuoco in una stanza",
+    "testata": "Social Up",
+    "anno": 2018,
+    "album": "Il fuoco in una stanza",
+    "anno_album": 2018,
+    "link": "https://www.socialup.it/intervista-the-zen-circus-tra-catene-e-panico-ce-il-fuoco-in-una-stanza/",
+    "type": "interview"
+  },
+  "lastampa_antibiografia_2019": {
+    "titolo": "Gli Zen Circus: “Nella nostra anti-biografia il vaffa... diventa un lieto fine”",
+    "testata": "La Stampa",
+    "anno": 2019,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.lastampa.it/spettacoli/2019/09/10/news/gli-zen-circus-nella-nostra-anti-biografia-il-vaffa-diventa-un-lieto-fine-1.37434412/amp/",
+    "type": "interview"
   }
 }
