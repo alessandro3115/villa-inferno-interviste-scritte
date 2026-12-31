@@ -889,5 +889,23 @@
     "anno_album": 2025,
     "link": "https://www.repubblica.it/robinson/2025/12/29/news/zen_circus_il_punk_rock_contro_il_male-425066621/amp/",
     "type": "interview"
+  },
+  "xl_repubblica_2018": {
+    "titolo": "Zen Circus, cuori allo specchio – Intervista ad Andrea Appino",
+    "testata": "XL Repubblica",
+    "anno": 2018,
+    "album": "Il fuoco in una stanza",
+    "anno_album": 2018,
+    "link": "https://xl.repubblica.it/articoli/zen-circus-cuori-allo-specchio/71795/",
+    "type": "interview"
+  },
+  "repubblica_2022": {
+    "titolo": "Zen Circus & Co. – Appino racconta i duetti di Cari fottutissimi amici",
+    "testata": "la Repubblica",
+    "anno": 2022,
+    "album": "Cari fottutissimi amici",
+    "anno_album": 2022,
+    "link": "https://www.repubblica.it/spettacoli/musica/2022/07/01/news/zen_circus-351849573/amp/",
+    "type": "interview"
   }
 }
