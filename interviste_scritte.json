@@ -754,5 +754,14 @@
     "anno_album": 2018,
     "link": "https://www.lindiependente.it/the-zen-circus-il-live-report-e-lintervista/",
     "type": "interview"
+  },
+  "altritaliani_2009": {
+    "titolo": "Zen Circus. Un qualunquismo per nulla rassegnato. Intervista a Appino.",
+    "testata": "Altritaliani",
+    "anno": 2009,
+    "album": "Andate tutti affanculo",
+    "anno_album": 2009,
+    "link": "https://altritaliani.net/article-zen-circus-un-qualunquismo-per/",
+    "type": "interview"
   }
 }
