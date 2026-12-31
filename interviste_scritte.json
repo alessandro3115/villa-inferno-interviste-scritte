@@ -907,5 +907,131 @@
     "anno_album": 2022,
     "link": "https://www.repubblica.it/spettacoli/musica/2022/07/01/news/zen_circus-351849573/amp/",
     "type": "interview"
+  },
+  "relics_firenze_2014": {
+    "titolo": "Ufo e Appino rispondono ai lettori di Repubblica Firenze – Resoconto dell’incontro",
+    "testata": "Relics",
+    "anno": 2014,
+    "album": "Canzoni contro la natura",
+    "anno_album": 2014,
+    "link": "https://www.relics-controsuoni.com/2014/04/zen-circus-ospiti-a-repubblica-firenze-testo-e-foto-di-valentina-cipriani.html",
+    "type": "interview"
+  },
+  "ukizero_villa_ada_2014": {
+    "titolo": "Gli Zen Circus a Villa Ada – Report e intervista a Ufo",
+    "testata": "UkiZero",
+    "anno": 2014,
+    "album": "Canzoni contro la natura",
+    "anno_album": 2014,
+    "link": "https://www.ukizero.com/zen-circus-villa-ada-072014-report-intervista-esclusiva/",
+    "type": "interview"
+  },
+  "repubblica_bologna_estragon_2018": {
+    "titolo": "Empatia, non politica – Karim Qqru alla vigilia del concerto all’Estragon",
+    "testata": "la Repubblica Bologna",
+    "anno": 2018,
+    "album": "Il fuoco in una stanza",
+    "anno_album": 2018,
+    "link": "https://bologna.repubblica.it/cronaca/2018/04/12/news/zen_circus-193676130/",
+    "type": "interview"
+  },
+  "repubblica_sky_arte_2018": {
+    "titolo": "Dal centro sociale a Sky Arte – Appino racconta il disco e il tour",
+    "testata": "la Repubblica",
+    "anno": 2018,
+    "album": "Il fuoco in una stanza",
+    "anno_album": 2018,
+    "link": "https://www.repubblica.it/spettacoli/musica/2018/04/13/news/zen_circus_dal_centro_sociale_a_sky_arte_ma_siamo_ancora_piu_rock_-193732854/amp/",
+    "type": "interview"
+  },
+  "ilgiorno_ufo_libro_2019": {
+    "titolo": "Ufo racconta il primo libro degli Zen Circus e i dieci anni di Andate tutti affanculo",
+    "testata": "Il Giorno",
+    "anno": 2019,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.ilgiorno.it/milano/cultura/zen-circus-bc647af8",
+    "type": "interview"
+  },
+  "repubblica_caotica_2020": {
+    "titolo": "Appino e Karim raccontano come è nata L’ultima casa accogliente",
+    "testata": "la Repubblica",
+    "anno": 2020,
+    "album": "L’ultima casa accogliente",
+    "anno_album": 2020,
+    "link": "https://www.repubblica.it/spettacoli/musica/2020/11/12/news/zen_circus-274033171/amp/",
+    "type": "interview"
+  },
+  "rollingstone_brani_2020": {
+    "titolo": "Appino racconta L’ultima casa accogliente canzone per canzone",
+    "testata": "Rolling Stone Italia",
+    "anno": 2020,
+    "album": "L’ultima casa accogliente",
+    "anno_album": 2020,
+    "link": "https://www.rollingstone.it/musica/interviste-musica/gli-zen-circus-raccontano-lultima-casa-accogliente-canzone-per-canzone/539311/",
+    "type": "interview"
+  },
+  "radiopopolare_karim_2020": {
+    "titolo": "Karim Qqru racconta L’ultima casa accogliente",
+    "testata": "Radio Popolare",
+    "anno": 2020,
+    "album": "L’ultima casa accogliente",
+    "anno_album": 2020,
+    "link": "https://www.radiopopolare.it/zen-circus-esce-lalbum-lultima-casa-accogliente",
+    "type": "interview"
+  },
+  "repubblica_ritorno_live_2021": {
+    "titolo": "Senza concerti non si può vivere – Gli Zen Circus tornano in tour",
+    "testata": "la Repubblica",
+    "anno": 2021,
+    "album": "L’ultima casa accogliente",
+    "anno_album": 2020,
+    "link": "https://www.repubblica.it/spettacoli/musica/2021/06/20/news/zen_circus-306879138/",
+    "type": "interview"
+  },
+  "repubblica_speranza_2025": {
+    "titolo": "Gli Zen Circus raccontano Il Male e le trappole della speranza",
+    "testata": "la Repubblica",
+    "anno": 2025,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://www.repubblica.it/spettacoli/musica/2025/09/23/news/zen_circus_intervista_il_male_album-424864647/amp/",
+    "type": "interview"
+  },
+  "indielife_bene_male_2025": {
+    "titolo": "Il bene, Il Male e gli Zen Circus – Intervista ad Andrea Appino",
+    "testata": "IndieLife",
+    "anno": 2025,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://www.indielife.it/2025/11/05/il-bene-il-male-e-gli-zen-circus/",
+    "type": "interview"
+  },
+  "repubblica_torino_ogr_2025": {
+    "titolo": "Appino e Ufo alle OGR – Il legame con Torino e il ricordo di Ugo Mazzia",
+    "testata": "la Repubblica Torino",
+    "anno": 2025,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://torino.repubblica.it/cronaca/2025/12/04/news/zen_circus_ogr_concerto-425019893/amp/",
+    "type": "interview"
+  },
+  "awand_18_2026": {
+    "titolo": "Appino racconta Il Male – Estratto dal n. 18, inverno 2025–2026",
+    "testata": "Awand",
+    "anno": 2026,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://www.awand.org/interviste/andrea-appino",
+    "type": "interview"
+  },
+  "unionesarda_karim_2026": {
+    "titolo": "Karim Qqru racconta Il Male, il tour e le radici sarde",
+    "testata": "L’Unione Sarda",
+    "anno": 2026,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://www.unionesarda.it/spettacoli/karim-qqru-lisola-nel-cuore-mia-nonna-mi-ha-insegnato-il-sardo-prima-dellitaliano-ixz0mr2a",
+    "type": "interview"
   }
 }
