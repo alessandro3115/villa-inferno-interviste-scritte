@@ -1069,5 +1069,41 @@
     "anno_album": 2025,
     "link": "https://www.open.online/2025/10/12/zen-circus-nuovo-album-intervista-video/",
     "type": "interview"
+  },
+  "left_karim_2016": {
+    "titolo": "Karim Qqru racconta La terza guerra mondiale e il «cattivismo» sui social – Estratto",
+    "testata": "Left",
+    "anno": 2016,
+    "album": "La terza guerra mondiale",
+    "anno_album": 2016,
+    "link": "https://left.it/2016/09/25/underground-sempre-cattivisti-mai-gli-zen-circus-presentano-il-nuovo-album/",
+    "type": "interview"
+  },
+  "huffpost_bruxelles_2026": {
+    "titolo": "Appino e Ufo a Bruxelles – Dieci anni di La terza guerra mondiale (anteprima, testo integrale per abbonati)",
+    "testata": "HuffPost Italia",
+    "anno": 2026,
+    "album": "La terza guerra mondiale",
+    "anno_album": 2016,
+    "link": "https://www.huffingtonpost.it/cultura/2026/04/24/news/il_novecento_e_un_passato_che_ritorna_incontro_con_gli_zen_circus-21756584/",
+    "type": "interview"
+  },
+  "repubblica_bologna_bonsai_2026": {
+    "titolo": "Appino racconta il tour estivo di Il Male e il legame con Bologna",
+    "testata": "la Repubblica Bologna",
+    "anno": 2026,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://bologna.repubblica.it/cronaca/2026/06/27/news/zen_circus_de_gregori_noi_ci_sponiamo_concerto_28_giugno_caserme_rosse-425437341/",
+    "type": "interview"
+  },
+  "ravenna_dintorni_villa_inferno_2026": {
+    "titolo": "Appino racconta le origini di Villa Inferno, Sanremo e il ritorno nei club",
+    "testata": "Ravenna e Dintorni",
+    "anno": 2026,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.ravennaedintorni.it/cultura/2026/12/16/appino-intervista-incontro-cisim/",
+    "type": "interview"
   }
 }
