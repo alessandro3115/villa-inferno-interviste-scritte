@@ -1105,5 +1105,68 @@
     "anno_album": null,
     "link": "https://www.ravennaedintorni.it/cultura/2026/12/16/appino-intervista-incontro-cisim/",
     "type": "interview"
+  },
+  "lastampa_social_2016": {
+    "titolo": "Appino racconta La terza guerra mondiale tra conflitti e violenza sui social",
+    "testata": "La Stampa",
+    "anno": 2016,
+    "album": "La terza guerra mondiale",
+    "anno_album": 2016,
+    "link": "https://www.lastampa.it/spettacoli/musica/2016/11/17/news/la-terza-guerra-mondiale-degli-zen-circus-viaggia-sui-social-odio-violenza-e-razzismo-1.34772434/",
+    "type": "interview"
+  },
+  "mescalina_roma_2019": {
+    "titolo": "Vent’anni di Zen Circus e Sanremo – Resoconto dell’incontro con Federico Guglielmi a Roma",
+    "testata": "Mescalina",
+    "anno": 2019,
+    "album": "Vivi si muore 1999-2019",
+    "anno_album": 2019,
+    "link": "https://www.mescalina.it/musica/special/14/02/2019/the-zen-circus",
+    "type": "interview"
+  },
+  "ladige_poplar_2019": {
+    "titolo": "Ufo al Poplar Festival di Trento – Il romanzo, Sanremo e il concerto alle Albere",
+    "testata": "l’Adige",
+    "anno": 2019,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.ladige.it/cultura-e-spettacoli/poplar-festival-oggi-alle-20-alle-albere-tutta-la-follia-rock-degli-zen-circus-x1hxewdz",
+    "type": "interview"
+  },
+  "indieforbunnies_romanzo_2019": {
+    "titolo": "Appino, Ufo e Karim raccontano come sono diventati personaggi di Andate tutti affanculo",
+    "testata": "Indie For Bunnies",
+    "anno": 2019,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.indieforbunnies.com/2019/09/30/la-difficolta-di-immaginarsi-come-personaggi-lintervista-agli-zen-circus-sul-libro-andate-tutti-affanculo/",
+    "type": "interview"
+  },
+  "carlino_pace_2022": {
+    "titolo": "Appino al concerto per la pace a Bologna – Uniti per fermare le bombe",
+    "testata": "Il Resto del Carlino",
+    "anno": 2022,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.ilrestodelcarlino.it/bologna/cronaca/zen-circus-uniti-per-fermare-le-bombe-3af95245",
+    "type": "interview"
+  },
+  "eco_bergamo_nxt_2022": {
+    "titolo": "Gli Zen Circus a Bergamo – L’amicizia e i duetti di Cari fottutissimi amici (articolo premium)",
+    "testata": "L’Eco di Bergamo",
+    "anno": 2022,
+    "album": "Cari fottutissimi amici",
+    "anno_album": 2022,
+    "link": "https://www.ecodibergamo.it/stories/premium/cultura-e-spettacoli/gli-zen-circus-bergamo-festa-canzoni-sullamicizia-o_1432201_11/",
+    "type": "interview"
+  },
+  "repubblica_onda_urto_2026": {
+    "titolo": "Appino racconta il tour di Il Male e il legame con la Festa di Radio Onda d’Urto",
+    "testata": "la Repubblica Milano",
+    "anno": 2026,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://milano.repubblica.it/cronaca/2026/08/21/news/zen_circus_concerto_radio_onda_urto-425538379/amp/",
+    "type": "interview"
   }
 }
