@@ -1330,5 +1330,59 @@
     "anno_album": 2025,
     "link": "https://www.ocanerarock.com/music/recensioni/the-zen-circus-il-male/",
     "type": "interview"
+  },
+  "livesicilia_ufo_sonica_2017": {
+    "titolo": "The Zen Circus: ritorno a Catania – Ufo racconta il Sonica 2001 e le origini del gruppo",
+    "testata": "LiveSicilia",
+    "anno": 2017,
+    "album": "La terza guerra mondiale",
+    "anno_album": 2016,
+    "link": "https://livesicilia.it/the-zen-circus-ritorno-a-catania/",
+    "type": "interview"
+  },
+  "goamagazine_fuoco_2018": {
+    "titolo": "Il fuoco in una stanza – Il collettivo intimo ma non maturo degli Zen Circus",
+    "testata": "GOA Magazine",
+    "anno": 2018,
+    "album": "Il fuoco in una stanza",
+    "anno_album": 2018,
+    "link": "https://www.goamagazine.it/il-fuoco-in-una-stanza-il-collettivo-intimo-ma-non-maturo-degli-zen-circus/",
+    "type": "interview"
+  },
+  "repubblica_firenze_appino_2020": {
+    "titolo": "Andrea Appino racconta L’ultima casa accogliente e il tempo della pandemia",
+    "testata": "la Repubblica – Firenze",
+    "anno": 2020,
+    "album": "L'ultima casa accogliente",
+    "anno_album": 2020,
+    "link": "https://firenze.repubblica.it/tempo-libero/articoli/musica/2020/11/22/news/appino_com_e_difficile_vivere_il_nostro_tempo_con_consapevolezza_-275302073/amp/",
+    "type": "interview"
+  },
+  "ansa_il_male_2025": {
+    "titolo": "Gli Zen Circus raccontano Il Male, la speranza e la scelta di esporsi",
+    "testata": "ANSA",
+    "anno": 2025,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://www.ansa.it/sito/notizie/cultura/2025/09/22/zen-circus-male-ci-circonda-speranza-e-una-trappola_b70e9900-5b5d-4a86-9ab2-12702d3259a6.html",
+    "type": "interview"
+  },
+  "repubblica_milano_qqru_2025": {
+    "titolo": "Karim Qqru racconta Il Male, le scalette e il ritorno all’Alcatraz",
+    "testata": "la Repubblica – Milano",
+    "anno": 2025,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://milano.repubblica.it/cronaca/2025/12/03/news/alcatraz_zen_circus_canzoni_il_male-425017516/amp/",
+    "type": "interview"
+  },
+  "lanazione_arezzo_mengo_2026": {
+    "titolo": "Appino e Ufo raccontano il legame con Arezzo e il Mengo (dichiarazioni)",
+    "testata": "La Nazione – Arezzo",
+    "anno": 2026,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.lanazione.it/arezzo/cronaca/mengo-internazionale-zen-circus-cresciuti-27884e80",
+    "type": "interview"
   }
 }
