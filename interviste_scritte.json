@@ -1321,5 +1321,14 @@
     "anno_album": null,
     "link": "https://xtm.it/andate-tutti-affanculo/",
     "type": "interview"
+  },
+  "ocanera_il_male_2025": {
+    "titolo": "Il Male e la radiografia del dolore – Intervista agli Zen Circus alla Feltrinelli di Roma",
+    "testata": "Oca Nera Rock",
+    "anno": 2025,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://www.ocanerarock.com/music/recensioni/the-zen-circus-il-male/",
+    "type": "interview"
   }
 }
