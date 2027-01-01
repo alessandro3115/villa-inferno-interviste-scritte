@@ -1240,5 +1240,41 @@
     "anno_album": null,
     "link": "https://www.melodylane.it/NEWSITO4/index.php/591-karim-qqru",
     "type": "interview"
+  },
+  "rockit_high_hopes_2014": {
+    "titolo": "High hopes – Appino, Ufo e Karim raccontano Canzoni contro la natura",
+    "testata": "Rockit",
+    "anno": 2014,
+    "album": "Canzoni contro la natura",
+    "anno_album": 2014,
+    "link": "https://www.rockit.it/intervista/zen-circus-nuovi-dischi-intervista-canzoni-contro-natura-chi-lha-visto",
+    "type": "interview"
+  },
+  "ilfattoquotidiano_guerra_2016": {
+    "titolo": "Zen Circus, la Terza guerra mondiale è arrivata – Intervista ad Appino",
+    "testata": "Il Fatto Quotidiano",
+    "anno": 2016,
+    "album": "La terza guerra mondiale",
+    "anno_album": 2016,
+    "link": "https://www.ilfattoquotidiano.it/2016/10/03/zen-circus-la-terza-guerra-mondiale-e-arrivata/3060369/",
+    "type": "interview"
+  },
+  "lanuovariviera_container_2016": {
+    "titolo": "L’allegro fatalismo degli Zen Circus – Intervista al Container di Grottammare",
+    "testata": "La Nuova Riviera",
+    "anno": 2016,
+    "album": "La terza guerra mondiale",
+    "anno_album": 2016,
+    "link": "https://www.lanuovariviera.it/category/dal-territorio/san-benedetto-del-tronto-notizie/lallegro-fatalismo-di-the-zen-circus-portato-sul-palco-del-container/",
+    "type": "interview"
+  },
+  "impattosonoro_il_male_2025": {
+    "titolo": "Il Male e il rock come ripartenza – Intervista a Karim Qqru",
+    "testata": "ImpattoSonoro",
+    "anno": 2025,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://www.impattosonoro.it/2025/11/17/interviste/zen-circus-il-male-il-rock-come-ripartenza",
+    "type": "interview"
   }
 }
