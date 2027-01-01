@@ -1510,5 +1510,140 @@
     "anno_album": 2025,
     "link": "https://www.villaggiomusicale.com/news/interviste/intervista-appino-zen-circus",
     "type": "interview"
+  },
+  "lastampa_appino_testamento_2013": {
+    "titolo": "Appino racconta Il Testamento e il rapporto con gli Zen Circus (progetto solista)",
+    "testata": "La Stampa",
+    "anno": 2013,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.lastampa.it/spettacoli/musica/2013/03/08/news/appino-mi-libero-dei-mostri-1.36110416/",
+    "type": "interview"
+  },
+  "lastampa_digito_appino_2013": {
+    "titolo": "Appino racconta il suo esordio solista e il concerto all’Hiroshima di Torino",
+    "testata": "La Stampa / Digi.TO",
+    "anno": 2013,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.lastampa.it/torino/2013/04/18/news/appino-live-all-hiroshima-per-il-suo-esordio-solista-1.36104985/amp/",
+    "type": "interview"
+  },
+  "exitwell_appino_2013": {
+    "titolo": "Andrea Appino – Il Testamento e la sua carriera (rivista cartacea, n. 2, pp. 8–9)",
+    "testata": "ExitWell",
+    "anno": 2013,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.exitwell.com/archivio-magazine/2013/EW-magazine-2013-02.pdf#page=8",
+    "type": "interview"
+  },
+  "freakout_karim_lndlc_2013": {
+    "titolo": "Karim Qqru racconta La Notte Dei Lunghi Coltelli, la musica, la politica e la letteratura (progetto parallelo)",
+    "testata": "Freak Out Magazine",
+    "anno": 2013,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.freakoutmagazine.it/04-05-2013/music-mag/interviste/11538/la-notte-dei-lunghi-coltelli-il-progetto-musicale-di-karim-qqru-batteria-nei-the-zen-circus-ci-parla-di-musica-politica-e-letteratura/",
+    "type": "interview"
+  },
+  "glistatigenerali_appino_2015": {
+    "titolo": "Andrea Appino è in coda sul Grande Raccordo Animale (progetto solista)",
+    "testata": "Gli Stati Generali",
+    "anno": 2015,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.glistatigenerali.com/cultura/musica/andrea-appino-e-in-coda-sul-grande-raccordo-animale/",
+    "type": "interview"
+  },
+  "urbanlife_prato_appino_2016": {
+    "titolo": "Andrea Appino racconta Grande Raccordo Animale e anticipa il nuovo album degli Zen Circus",
+    "testata": "Urban Life Webzine – Comune di Prato",
+    "anno": 2016,
+    "album": "La terza guerra mondiale",
+    "anno_album": 2016,
+    "link": "https://portalegiovani.prato.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/10298",
+    "type": "interview"
+  },
+  "traks_pellegrini_2020": {
+    "titolo": "Maestro Pellegrini – Boxe, gli Zen Circus e il suo esordio solista",
+    "testata": "TRAKS",
+    "anno": 2020,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.musictraks.com/maestro-pellegrini-intervista-cinqueminuticon/",
+    "type": "interview"
+  },
+  "endofcentury_pellegrini_2020": {
+    "titolo": "Maestro Pellegrini racconta Fragile, la carriera negli Zen Circus e Sanremo",
+    "testata": "End of a Century",
+    "anno": 2020,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://endofacentury.it/2020/09/26/maestro-pellegrini-intervista-ispirato-da-damon-albarn-in-fragile-affronto-le-mie-paure/",
+    "type": "interview"
+  },
+  "ilmuro_pellegrini_2020": {
+    "titolo": "Maestro Pellegrini – Fragile e il rapporto tra carriera solista e gli Zen Circus",
+    "testata": "Il Muro Magazine",
+    "anno": 2020,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.ilmuromagazine.com/maestro-pellegrini-fragile/",
+    "type": "interview"
+  },
+  "ilgiorno_pellegrini_2020": {
+    "titolo": "Francesco Pellegrini racconta il suo primo album e il legame con gli Zen Circus",
+    "testata": "Il Giorno",
+    "anno": 2020,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.ilgiorno.it/milano/cultura/franscesco-maestro-pellegrini-a8eb09ee",
+    "type": "interview"
+  },
+  "sound36_pellegrini_2020": {
+    "titolo": "Maestro Pellegrini racconta Fragile e l’esperienza di Sanremo con gli Zen Circus",
+    "testata": "SOund36",
+    "anno": 2020,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.sound36.com/maestro-pellegrini-intervista/",
+    "type": "interview"
+  },
+  "rockambula_pellegrini_2020": {
+    "titolo": "Maestro Pellegrini – Scrivere canzoni ai tempi del Covid, dagli Zen Circus al progetto solista",
+    "testata": "Rockambula",
+    "anno": 2020,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.rockambula.com/scrivere-canzoni-ai-tempi-del-covid-intervista-a-maestro-pellegrini/",
+    "type": "interview"
+  },
+  "indieroccia_pellegrini_2020": {
+    "titolo": "Maestro Pellegrini racconta la sua carriera e Fragile (progetto solista)",
+    "testata": "Indie-Roccia",
+    "anno": 2020,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.indie-roccia.it/interviste/interview-maestro-pellegrini/",
+    "type": "interview"
+  },
+  "lerane_appino_humanize_2023": {
+    "titolo": "Andrea Appino racconta Humanize, le contraddizioni umane e il rapporto con gli Zen Circus",
+    "testata": "Le Rane",
+    "anno": 2023,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.lerane.net/interviste/humanize-di-appino-un-audio-documentario-sulle-irrisolvibili-contraddizioni-umane/",
+    "type": "interview"
+  },
+  "ladige_appino_2024": {
+    "titolo": "Andrea Appino presenta Humanize a Trento (estratto dell’intervista cartacea)",
+    "testata": "L’Adige",
+    "anno": 2024,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.ladige.it/cultura-e-spettacoli/le-inquietudini-sonore-del-nuovo-disco-di-appino-arrivano-live-al-teatro-sanbapolis-di-trento-xaautp1f",
+    "type": "interview"
   }
 }
