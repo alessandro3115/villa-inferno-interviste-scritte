@@ -1645,5 +1645,122 @@
     "anno_album": null,
     "link": "https://www.ladige.it/cultura-e-spettacoli/le-inquietudini-sonore-del-nuovo-disco-di-appino-arrivano-live-al-teatro-sanbapolis-di-trento-xaautp1f",
     "type": "interview"
+  },
+  "indieeye_appino_chianciano_2013": {
+    "titolo": "Andrea Appino alla Festa della Musica di Chianciano – Intervista",
+    "testata": "Indie-eye",
+    "anno": 2013,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.indie-eye.it/recensore/coverstory/andrea-appino-alla-festa-della-musica-di-chianciano-i-festival-di-volontari-meriterebbero-la-prima-di-copertina.html",
+    "type": "interview"
+  },
+  "allinfo_appino_2015": {
+    "titolo": "Le interviste di Allinfo.it – Appino (Zen Circus)",
+    "testata": "Allinfo.it / PRESSALCUBO",
+    "anno": 2015,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://pressalcubo.wordpress.com/2015/05/30/le-interviste-di-allinfo-it-appino-zencircus/",
+    "type": "interview"
+  },
+  "relics_appino_feltrinelli_pisa_2015": {
+    "titolo": "Appino alla Feltrinelli di Pisa – Incontro e intervista",
+    "testata": "Relics Controsuoni",
+    "anno": 2015,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.relics-controsuoni.com/2015/06/appino-live-feltrinelli-pisa-testo-e-foto-di-valentina-cipriani.html",
+    "type": "interview"
+  },
+  "ritrattidinote_appino_2015": {
+    "titolo": "Appino – Il palco è un non luogo, un punto di verità",
+    "testata": "Ritratti di Note",
+    "anno": 2015,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.ritrattidinote.it/interviste/appino-il-grande-raccordo-animale-tour.html",
+    "type": "interview"
+  },
+  "ibs_zen_romanzo_2019": {
+    "titolo": "Zen Circus tra musica e libri – Intervista ad Appino, Ufo e Karim sul romanzo Andate tutti affanculo",
+    "testata": "IBS",
+    "anno": 2019,
+    "album": "Vivi si muore 1999-2019",
+    "anno_album": 2019,
+    "link": "https://www.ibs.it/intervista-zen-circus-amerighi-libro",
+    "type": "interview"
+  },
+  "spettakolo_pellegrini_2020": {
+    "titolo": "Francesco Pellegrini, il chitarrista degli Zen in tour – Intervista",
+    "testata": "Spettakolo!",
+    "anno": 2020,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.spettakolo.it/2020/01/26/francesco-pellegrini-il-chitarrista-degli-zen-in-tour-intervista/",
+    "type": "interview"
+  },
+  "asinovola_karim_concorto_2023": {
+    "titolo": "Karim Qqru – Contro la schizofrenia della vita odierna: musica e cinema",
+    "testata": "Asino Vola / Concorto Film Festival",
+    "anno": 2023,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://asinovolablog.it/intervista-karim-qqru/",
+    "type": "interview"
+  },
+  "billboard_appino_humanize_2023": {
+    "titolo": "Appino racconta Humanize, traccia per traccia",
+    "testata": "Billboard Italia",
+    "anno": 2023,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://billboard.it/top-story/appino-humanize-album/2023/11/18141895/",
+    "type": "interview"
+  },
+  "noisyroad_appino_humanize_2023": {
+    "titolo": "Humanize, alla ricerca dell’umanità – Intervista ad Appino",
+    "testata": "Noisyroad",
+    "anno": 2023,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.noisyroad.it/interviste/humanize-alla-ricerca-dellumanita-intervista-ad-appino_42762",
+    "type": "interview"
+  },
+  "fanpage_appino_2024": {
+    "titolo": "Appino – Scrivere per gli Zen Circus e per sé stesso",
+    "testata": "Fanpage.it",
+    "anno": 2024,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.fanpage.it/cultura/appino-quando-scrivo-per-gli-zen-circus-penso-al-pubblico-se-scrivo-per-me-faccio-i-fatti-miei/",
+    "type": "interview"
+  },
+  "lanazione_appino_viper_2024": {
+    "titolo": "Andrea Appino al Viper – Un viaggio nell’umanità",
+    "testata": "La Nazione – Firenze",
+    "anno": 2024,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.lanazione.it/firenze/cronaca/andrea-appino-al-viper-un-viaggio-nellumanita-ebc7d620",
+    "type": "interview"
+  },
+  "alfabetodelrock_appino_2024": {
+    "titolo": "Appino – Non sei solo: intervista a Parma",
+    "testata": "Alfabeto del Rock",
+    "anno": 2024,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.alfabetodelrock.it/2024/12/19/appino-non-sei-solo/",
+    "type": "interview"
+  },
+  "carlino_karim_metropolis_2025": {
+    "titolo": "Metropolis – Intervista a Karim Qqru: musica, cinema e gli Zen Circus",
+    "testata": "Il Resto del Carlino – Cesena",
+    "anno": 2025,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.ilrestodelcarlino.it/cesena/cronaca/metropolis-e-degno-di-note-4c661c18",
+    "type": "interview"
   }
 }
