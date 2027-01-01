@@ -1285,5 +1285,14 @@
     "anno_album": 2016,
     "link": "https://asapfanzine.blogspot.com/2016/09/the-zen-circus-la-terza-guerra-mondiale.html?m=0",
     "type": "interview"
+  },
+  "corriere_landi_2016": {
+    "titolo": "Gli alternativi da classifica – Intervento di Andrea Appino",
+    "testata": "Corriere della Sera (archivio Cinquantamila)",
+    "anno": 2016,
+    "album": "La terza guerra mondiale",
+    "anno_album": 2016,
+    "link": "https://www.cinquantamila.it/storyTellerArticolo.php?storyId=5832c50041750",
+    "type": "interview"
   }
 }
