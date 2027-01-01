@@ -1195,5 +1195,50 @@
     "anno_album": 2025,
     "link": "https://www.cromosomimedia.com/2025/10/06/zen-circus-quando-il-rock-guarda-in-faccia-il-male-si-puo-fare-cultura-in-italia-senza-essere-immersi-nel-turbo-capitalismo/",
     "type": "interview"
+  },
+  "lerane_karim_2020": {
+    "titolo": "Karim Qqru racconta L’ultima casa accogliente e le registrazioni di Doctor Seduction",
+    "testata": "Le Rane",
+    "anno": 2020,
+    "album": "L’ultima casa accogliente",
+    "anno_album": 2020,
+    "link": "https://www.lerane.net/interviste/il-circo-zen-e-davvero-lultima-casa-accogliente/",
+    "type": "interview"
+  },
+  "rockol_romanzo_2019": {
+    "titolo": "Gli Zen Circus raccontano l’anti-biografia Andate tutti affanculo",
+    "testata": "Rockol",
+    "anno": 2019,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.rockol.it/news-706961/zen-circus-libro-biografia-andate-tutti-affanculo-intervista",
+    "type": "interview"
+  },
+  "mitomorrow_il_male_2025": {
+    "titolo": "Appino e Ufo – Il Male e il ritorno alle origini della band",
+    "testata": "Mi-Tomorrow",
+    "anno": 2025,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://www.mitomorrow.it/vivimi/origini-zen-circus-il-male/",
+    "type": "interview"
+  },
+  "huffpost_messaggero_sanremo_2019": {
+    "titolo": "Gli Zen Circus a Sanremo – Estratti dell’intervista al Messaggero",
+    "testata": "HuffPost Italia / Il Messaggero",
+    "anno": 2019,
+    "album": "Vivi si muore 1999-2019",
+    "anno_album": 2019,
+    "link": "https://www.huffingtonpost.it/2019/02/06/zen-circus-non-ci-sentiamo-alieni-nella-terra-dei-papaveri-la-classifica-ci-piacerebbe-arrivare-ultimi_a_23662686/",
+    "type": "interview"
+  },
+  "melodylane_karim_2018": {
+    "titolo": "Talking Drums – Karim Qqru racconta il suo ingresso negli Zen Circus e gli arrangiamenti della batteria (2018 circa, data non indicata)",
+    "testata": "Melody Lane",
+    "anno": 2018,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.melodylane.it/NEWSITO4/index.php/591-karim-qqru",
+    "type": "interview"
   }
 }
