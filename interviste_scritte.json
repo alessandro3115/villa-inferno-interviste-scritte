@@ -1384,5 +1384,131 @@
     "anno_album": null,
     "link": "https://www.lanazione.it/arezzo/cronaca/mengo-internazionale-zen-circus-cresciuti-27884e80",
     "type": "interview"
+  },
+  "relics_appino_2013": {
+    "titolo": "Appino tra rock e cantautorato – Il Testamento e anticipazioni di Canzoni contro la natura",
+    "testata": "Relics",
+    "anno": 2013,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.relics-controsuoni.com/2013/12/intervista-ad-andrea-appino-tra-rock-e-cantautorato-testo-e-foto-di-valentina-cipriani.html",
+    "type": "interview"
+  },
+  "impattosonoro_karim_lndlc_2013": {
+    "titolo": "Karim Qqru con La Notte dei Lunghi Coltelli – Intervista su Morte a credito (progetto parallelo)",
+    "testata": "ImpattoSonoro",
+    "anno": 2013,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.impattosonoro.it/2013/03/07/interviste/intervista-a-la-notte-dei-lunghi-coltelli",
+    "type": "interview"
+  },
+  "erasuperba_genova_2014": {
+    "titolo": "Appino e Ufo alla Feltrinelli di Genova – Resoconto dell’incontro e dichiarazioni",
+    "testata": "Era Superba",
+    "anno": 2014,
+    "album": "Canzoni contro la natura",
+    "anno_album": 2014,
+    "link": "https://genova.erasuperba.it/zen-circus-canzoni-contro-la-natura",
+    "type": "interview"
+  },
+  "traks_appino_2015": {
+    "titolo": "Appino, una solitudine piacevole – Grande raccordo animale e gli Zen Circus (progetto solista)",
+    "testata": "TRAKS",
+    "anno": 2015,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.musictraks.com/appino-intervista-traks/",
+    "type": "interview"
+  },
+  "distopic_appino_2015": {
+    "titolo": "Appino – Grande raccordo animale e il rapporto con gli Zen Circus (progetto solista)",
+    "testata": "Distopic",
+    "anno": 2015,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.distopic.it/appino-intervista2015/",
+    "type": "interview"
+  },
+  "repubblica_appino_2015": {
+    "titolo": "Appino racconta Grande raccordo animale (progetto solista)",
+    "testata": "la Repubblica",
+    "anno": 2015,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.repubblica.it/spettacoli/musica/2015/06/03/news/appino-115940966/amp/",
+    "type": "interview"
+  },
+  "rollingstone_appino_2015": {
+    "titolo": "Appino – Grande raccordo animale e le differenze tra il progetto solista e gli Zen Circus",
+    "testata": "Rolling Stone Italia",
+    "anno": 2015,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.rollingstone.it/musica/interviste-musica/appino-grande-raccordo-animale/267965/",
+    "type": "interview"
+  },
+  "suonoibrido_verona_2019": {
+    "titolo": "Gli Zen Circus alla Feltrinelli di Verona – Resoconto dell’incontro sul romanzo Andate tutti affanculo",
+    "testata": "Suono Ibrido",
+    "anno": 2019,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://suonoibrido.com/2019/11/21/zen-circus-lincontro-alla-feltrinelli-di-verona/",
+    "type": "interview"
+  },
+  "rollingstone_appino_humanize_2023": {
+    "titolo": "Humanize, lo sciame umano secondo Appino (progetto solista)",
+    "testata": "Rolling Stone Italia",
+    "anno": 2023,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.rollingstone.it/musica/interviste-musica/humanize-lo-sciame-umano-secondo-appino/804238/",
+    "type": "interview"
+  },
+  "wired_appino_humanize_2023": {
+    "titolo": "Appino racconta l’umanità con Humanize (progetto solista)",
+    "testata": "Wired Italia",
+    "anno": 2023,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.wired.it/article/appino-humanize-intervista/",
+    "type": "interview"
+  },
+  "ful_appino_humanize_2024": {
+    "titolo": "Andrea Appino: che rumore fa l’umanità? (progetto solista)",
+    "testata": "FUL – Firenze Urban Lifestyle",
+    "anno": 2024,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://firenzeurbanlifestyle.com/andrea-appino/",
+    "type": "interview"
+  },
+  "musicadalpalco_appino_2024": {
+    "titolo": "Andrea Appino racconta l’Humanize tour (progetto solista)",
+    "testata": "Musica Dal Palco",
+    "anno": 2024,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.musicadalpalco.com/2024/02/24/andrea-appino-humanizer-tour-da-solista-del-frontman-degli-zen-circus-intervista/",
+    "type": "interview"
+  },
+  "indieeye_karim_dirttapes_2025": {
+    "titolo": "Audiocassette e altre resistenze analogiche – Intervista a Karim Qqru su Dirt Tapes (progetto parallelo)",
+    "testata": "Indie-eye",
+    "anno": 2025,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.indie-eye.it/recensore/news/audiocassette-e-altre-resistenze-analogiche-karim-qqru-dirt-tapes-lintervista.html",
+    "type": "interview"
+  },
+  "villaggiomusicale_appino_2025": {
+    "titolo": "Il Male secondo Appino degli Zen Circus",
+    "testata": "Villaggio Musicale",
+    "anno": 2025,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://www.villaggiomusicale.com/news/interviste/intervista-appino-zen-circus",
+    "type": "interview"
   }
 }
