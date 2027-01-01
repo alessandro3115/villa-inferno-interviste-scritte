@@ -1762,5 +1762,32 @@
     "anno_album": null,
     "link": "https://www.ilrestodelcarlino.it/cesena/cronaca/metropolis-e-degno-di-note-4c661c18",
     "type": "interview"
+  },
+  "singolari_significati_2001_appino": {
+    "titolo": "Singolari Significati – Intervista ad Appino: le origini degli Zen e i primi dischi (2001–2002 circa; data non indicata)",
+    "testata": "Singolari Significati / Toscana in Concerto",
+    "anno": 2001,
+    "album": "Visited by the Ghost of Blind Willie Lemon Juice Namington IV",
+    "anno_album": 2001,
+    "link": "https://www.rosignanonline.com/the_zen_circus_intervista.htm",
+    "type": "interview"
+  },
+  "troublezine_2009": {
+    "titolo": "Zen Circus – Intervista a Ufo e Karim al Bitte di Milano (15 ottobre 2009, archivio storico)",
+    "testata": "Troublezine",
+    "anno": 2009,
+    "album": "Andate tutti affanculo",
+    "anno_album": 2009,
+    "link": "https://web.archive.org/web/20120521212500/http://troublezine.it/interviews/12265/zen-circus",
+    "type": "interview"
+  },
+  "rockit_appino_2013_ritratto": {
+    "titolo": "Appino – Ritratto di famiglia (Il Testamento e gli Zen Circus)",
+    "testata": "Rockit",
+    "anno": 2013,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.rockit.it/intervista/appino-zen-circus-vasco-rossi-teatro-degli-orrori-intervista-testamento",
+    "type": "interview"
   }
 }
