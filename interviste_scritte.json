@@ -1168,5 +1168,32 @@
     "anno_album": 2025,
     "link": "https://milano.repubblica.it/cronaca/2026/08/21/news/zen_circus_concerto_radio_onda_urto-425538379/amp/",
     "type": "interview"
+  },
+  "radiosiani_ufo_2021": {
+    "titolo": "Ufo racconta suggestioni, fallimenti e risurrezioni di L’ultima casa accogliente",
+    "testata": "Radio Siani",
+    "anno": 2021,
+    "album": "L’ultima casa accogliente",
+    "anno_album": 2020,
+    "link": "https://www.radiosiani.com/2021/01/14/ufo-degli-the-zen-circus-nell-ultima-casa-accogliente-raccontiamo-suggestioni-fallimenti-e-risurrezioni/",
+    "type": "interview"
+  },
+  "rockol_il_male_2025": {
+    "titolo": "Appino racconta Il Male – Il male non è intorno a noi, il male siamo noi",
+    "testata": "Rockol",
+    "anno": 2025,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://www.rockol.it/news-754211/zen-circus-il-male-siamo-vecchie-troie-della-generazione-x-intervista?amp=1",
+    "type": "interview"
+  },
+  "cromosomi_il_male_2025": {
+    "titolo": "Appino e Ufo raccontano Il Male – Generazioni, ironia e cultura",
+    "testata": "Cromosomi",
+    "anno": 2025,
+    "album": "Il Male",
+    "anno_album": 2025,
+    "link": "https://www.cromosomimedia.com/2025/10/06/zen-circus-quando-il-rock-guarda-in-faccia-il-male-si-puo-fare-cultura-in-italia-senza-essere-immersi-nel-turbo-capitalismo/",
+    "type": "interview"
   }
 }
