@@ -1294,5 +1294,32 @@
     "anno_album": 2016,
     "link": "https://www.cinquantamila.it/storyTellerArticolo.php?storyId=5832c50041750",
     "type": "interview"
+  },
+  "ildolomiti_poplar_ufo_2019": {
+    "titolo": "Poplar Festival di Trento – Ufo intervistato nel backstage",
+    "testata": "il Dolomiti",
+    "anno": 2019,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.ildolomiti.it/societa/2019/poplar-dietro-le-quinte-dagli-zen-circus-evento-degno-dei-maggiori-festival-italiani-alla-bimba-di-7-anni-spuntata-nel-backstage",
+    "type": "interview"
+  },
+  "offtopic_primomaggio_2018": {
+    "titolo": "Primo Maggio a Roma – Interventi di Ufo e Francesco Pellegrini nel backstage",
+    "testata": "Off Topic Magazine",
+    "anno": 2018,
+    "album": "Il fuoco in una stanza",
+    "anno_album": 2018,
+    "link": "https://offtopicmagazine.net/2018/05/14/doveva-succedere-ed-e-successo-primo-maggio-roma-2018-piazza-san-giovanni-in-laterano-roma/",
+    "type": "interview"
+  },
+  "extra_candelai_2019": {
+    "titolo": "Ai Candelai di Palermo – Conversazione con Ufo e Appino dopo la presentazione del romanzo",
+    "testata": "Extra! Music Magazine",
+    "anno": 2019,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://xtm.it/andate-tutti-affanculo/",
+    "type": "interview"
   }
 }
