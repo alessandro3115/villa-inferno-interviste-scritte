@@ -1789,5 +1789,14 @@
     "anno_album": null,
     "link": "https://www.rockit.it/intervista/appino-zen-circus-vasco-rossi-teatro-degli-orrori-intervista-testamento",
     "type": "interview"
+  },
+  "crackman_lazzari_2000": {
+    "titolo": "THE ZEN – Intervista ad Andrea, Ufo e Teskio (destinata a Crackman, dicembre 2000; archivio del sito ufficiale 2001)",
+    "testata": "Crackman / Francesco Lazzari – archivio sito ufficiale",
+    "anno": 2000,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://web.archive.org/web/20011122014122/http://www.geocities.com:80/iceforeveryone/intervista.html",
+    "type": "interview"
   }
 }
