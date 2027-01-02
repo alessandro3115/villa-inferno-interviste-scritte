@@ -1825,5 +1825,23 @@
     "anno_album": null,
     "link": "https://ondalternativa.it/intervista-al-maestro-pellegrini-che-ci-parla-in-anteprima-del-suo-nuovo-disco/",
     "type": "interview"
+  },
+  "radiocorriere_tv_2018_appino": {
+    "titolo": "Il nostro senso della vita – Appino racconta Il fuoco in una stanza e il Primo Maggio",
+    "testata": "Radiocorriere TV – Rai",
+    "anno": 2018,
+    "album": "Il fuoco in una stanza",
+    "anno_album": 2018,
+    "link": "https://www.rai.it/dl/doc/1524898844040_RDTV17_donw.pdf#page=8",
+    "type": "interview"
+  },
+  "repubblica_bologna_2014_karim_ufo": {
+    "titolo": "Karim e Ufo raccontano la registrazione di Canzoni contro la natura a Bologna (dichiarazioni, 7 marzo)",
+    "testata": "la Repubblica – Bologna",
+    "anno": 2014,
+    "album": "Canzoni contro la natura",
+    "anno_album": 2014,
+    "link": "https://bologna.repubblica.it/cronaca/2014/03/07/news/gli_appuntamenti_di_venerd_7-80375187/",
+    "type": "interview"
   }
 }
