@@ -1861,5 +1861,23 @@
     "anno_album": 2022,
     "link": "https://www.corriereromagna.it/archivio/il-raduno-dei-zen-circus-a-villa-inferno-e-poi-il-live-al-vidia-PVCR403286",
     "type": "interview"
+  },
+  "piuomenopop_pellegrini_2020": {
+    "titolo": "Maestro Pellegrini – Le canzoni che verranno, la carriera e la collaborazione con Appino",
+    "testata": "Più o Meno POP",
+    "anno": 2020,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.piuomenopop.it/index.php/2020/01/12/intervista-a-maestro-pellegrini/",
+    "type": "interview"
+  },
+  "indielife_pellegrini_2020": {
+    "titolo": "Maestro Pellegrini, un essere umano di professione – Fragile e il legame con gli Zen Circus",
+    "testata": "Indielife",
+    "anno": 2020,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.indielife.it/2020/09/25/maestro-pellegrini-intervista/",
+    "type": "interview"
   }
 }
