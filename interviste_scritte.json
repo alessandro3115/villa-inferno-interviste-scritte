@@ -1843,5 +1843,23 @@
     "anno_album": 2014,
     "link": "https://bologna.repubblica.it/cronaca/2014/03/07/news/gli_appuntamenti_di_venerd_7-80375187/",
     "type": "interview"
+  },
+  "sky_tg24_karim_dirttapes_2021": {
+    "titolo": "Karim Qqru racconta la nascita di Dirt Tapes e la passione per le musicassette (progetto parallelo)",
+    "testata": "Sky TG24",
+    "anno": 2021,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://tg24.sky.it/spettacolo/musica/2021/10/14/dirt-tapes-etichetta-musicassette",
+    "type": "interview"
+  },
+  "corriere_romagna_villa_inferno_2022": {
+    "titolo": "Appino racconta le origini del raduno di Villa Inferno (17 settembre)",
+    "testata": "Corriere Romagna",
+    "anno": 2022,
+    "album": "Cari fottutissimi amici",
+    "anno_album": 2022,
+    "link": "https://www.corriereromagna.it/archivio/il-raduno-dei-zen-circus-a-villa-inferno-e-poi-il-live-al-vidia-PVCR403286",
+    "type": "interview"
   }
 }
