@@ -1879,5 +1879,41 @@
     "anno_album": null,
     "link": "https://www.indielife.it/2020/09/25/maestro-pellegrini-intervista/",
     "type": "interview"
+  },
+  "repubblica_genova_appino_tenco_2013": {
+    "titolo": "L’importanza di essere Zen – Appino, il premio Tenco e il nuovo album degli Zen Circus",
+    "testata": "la Repubblica – Genova",
+    "anno": 2013,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://genova.repubblica.it/cronaca/2013/10/18/news/zen-68855663/amp/",
+    "type": "interview"
+  },
+  "rockol_appino_testamento_2023": {
+    "titolo": "L’album necessario che Appino oggi non riuscirebbe a riscrivere – Il Testamento e gli Zen Circus (progetto solista)",
+    "testata": "Rockol",
+    "anno": 2023,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.rockol.it/news-735671/appino-zen-circus-il-testamento-e-nuovo-album-solista-intervista?amp=1",
+    "type": "interview"
+  },
+  "intoscana_pellegrini_indieretta_2025": {
+    "titolo": "Maestro Pellegrini racconta Indieretta Show e Bobo Rondelli (intervista breve, progetto parallelo)",
+    "testata": "intoscana",
+    "anno": 2025,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://www.intoscana.it/it/indieretta-show-il-format-itinerante-di-francesco-pellegrini-fa-tappa-a-firenze-con-bobo-rondelli/",
+    "type": "interview"
+  },
+  "lanazione_firenze_ultimo_club_2022": {
+    "titolo": "Zen Circus, il ritorno – Una festa in musica guarnita di intimità (dichiarazioni)",
+    "testata": "La Nazione – Firenze",
+    "anno": 2022,
+    "album": "L’ultima casa accogliente",
+    "anno_album": 2020,
+    "link": "https://www.lanazione.it/firenze/cronaca/zen-circus-il-ritorno-una-festa-in-musica-guarnita-di-intimita-0735e647",
+    "type": "interview"
   }
 }
