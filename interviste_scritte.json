@@ -1798,5 +1798,32 @@
     "anno_album": null,
     "link": "https://web.archive.org/web/20011122014122/http://www.geocities.com:80/iceforeveryone/intervista.html",
     "type": "interview"
+  },
+  "noise_symphony_2016_karim": {
+    "titolo": "Trattative coi The Zen Circus per la 3a Guerra Mondiale – Intervista a Karim Qqru",
+    "testata": "Noise Symphony",
+    "anno": 2016,
+    "album": "La terza guerra mondiale",
+    "anno_album": 2016,
+    "link": "https://www.noisesymphony.com/intervista-zen-circus/",
+    "type": "interview"
+  },
+  "vulcano_statale_2020_maestro_pellegrini": {
+    "titolo": "Sono «Fragile» – Intervista a Maestro Pellegrini (progetto solista)",
+    "testata": "Vulcano Statale",
+    "anno": 2020,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://vulcanostatale.it/2020/12/sono-fragile-intervista-a-maestro-pellegrini/",
+    "type": "interview"
+  },
+  "ondalternativa_2024_maestro_pellegrini": {
+    "titolo": "Maestro Pellegrini presenta Chi sono io a Pisa (progetto solista)",
+    "testata": "Ondalternativa",
+    "anno": 2024,
+    "album": "Interviste generali e storiche",
+    "anno_album": null,
+    "link": "https://ondalternativa.it/intervista-al-maestro-pellegrini-che-ci-parla-in-anteprima-del-suo-nuovo-disco/",
+    "type": "interview"
   }
 }
